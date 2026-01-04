@@ -2,60 +2,113 @@
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
-    <title>Trang cá nhân</title>
+    <title>Xuan My Truong | Portfolio</title>
     <style>
         body {
+            margin: 0;
             font-family: Arial, sans-serif;
-            background: #f4f6f8;
+            background: #f5f7f6;
+            color: #333;
+        }
+        header {
+            background: #16a34a;
+            color: white;
+            padding: 80px 20px;
             text-align: center;
-            padding: 40px;
+        }
+        section {
+            max-width: 900px;
+            margin: auto;
+            padding: 60px 20px;
+        }
+        h2 {
+            color: #16a34a;
+            margin-bottom: 20px;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 12px 20px;
+            background: white;
+            color: #16a34a;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
         }
         .card {
             background: white;
-            max-width: 400px;
-            margin: auto;
-            padding: 30px;
+            padding: 20px;
             border-radius: 10px;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
         }
-        img {
-            width: 150px;
-            border-radius: 50%;
-        }
-        a {
-            display: inline-block;
-            margin: 10px;
-            padding: 10px 15px;
-            background: #007bff;
+        footer {
+            background: #16a34a;
             color: white;
-            text-decoration: none;
-            border-radius: 5px;
+            text-align: center;
+            padding: 20px;
         }
     </style>
 </head>
 <body>
 
-<div class="card">
-    <img src="https://via.placeholder.com/150" alt="avatar">
-    <h1>Xuan My Truong</h1>
-    <p>Welcome to my world 🌏</p>
+<header>
+    <h1>👋 Xuân Mỹ Trương</h1>
+    <p>Personal Website & Portfolio</p>
+    <a class="btn" href="https://www.linkedin.com/in/xuan-my-truong-88867a205/" target="_blank">
+        LinkedIn
+    </a>
+</header>
 
-    <a href="https://github.com/xuanmytruong">GitHub</a>
-    <a href="https://www.linkedin.com/in/xuan-my-truong-88867a205/"
-   target="_blank"
-   style="
-     display: inline-block;
-     padding: 10px 16px;
-     background-color: #0A66C2;
-     color: white;
-     text-decoration: none;
-     border-radius: 6px;
-     font-weight: bold;
-   ">
-   LinkedIn
-</a>
+<section>
+    <h2>🙋 About Me</h2>
+    <div class="card">
+        <p>
+            Xin chào! Tôi đang xây dựng web cá nhân bằng GitHub Pages.
+            Trang này dùng để giới thiệu bản thân và các dự án của tôi.
+        </p>
+    </div>
+</section>
 
-</div>
+<section>
+    <h2>🛠 Skills</h2>
+    <div class="card">
+        <ul>
+            <li>HTML / CSS cơ bản</li>
+            <li>GitHub & GitHub Pages</li>
+            <li>Web cá nhân / Portfolio</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h2>💼 Portfolio</h2>
+    <div class="card">
+        <strong>🌐 Personal Website</strong>
+        <p>Website cá nhân chạy trên GitHub Pages.</p>
+    </div>
+
+    <div class="card">
+        <strong>📁 Project tiếp theo</strong>
+        <p>Bạn có thể thêm dự án sau.</p>
+    </div>
+</section>
+
+<section>
+    <h2>📫 Contact</h2>
+    <div class="card">
+        <p>Email: your-email@gmail.com</p>
+        <p>LinkedIn: 
+            <a href="https://www.linkedin.com/in/xuan-my-truong-88867a205/" target="_blank">
+                Xuan My Truong
+            </a>
+        </p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Xuân Mỹ Trương
+</footer>
 
 </body>
 </html>
